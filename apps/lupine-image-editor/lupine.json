@@ -26,6 +26,11 @@
     },
     {
       "env": "all",
+      "from": "web/src/lupine-image-editor/assets",
+      "to": "web/lupine-image-editor/assets"
+    },
+    {
+      "env": "all",
       "from": "api/resources",
       "to": "data/resources"
     }
